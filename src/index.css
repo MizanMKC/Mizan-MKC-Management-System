@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: #17251F;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #087A50 0%, #16A36A 100%);
+}
+
+.brand-gradient-hover:hover {
+  background: linear-gradient(135deg, #066341 0%, #128C5B 100%);
+}
+
+/* Crisp, clearly visible borders for all application data tables */
+table thead tr {
+  border-bottom: 2px solid #BACBC0 !important;
+  background-color: #F2F7F4;
+}
+
+table th,
+table td {
+  border-right: 1.5px solid #D3E0D7;
+}
+
+table th:last-child,
+table td:last-child {
+  border-right: none;
+}
+
+table tbody tr {
+  border-bottom: 1.5px solid #C8D6CD !important;
+}
+
+table tbody tr:last-child {
+  border-bottom: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
