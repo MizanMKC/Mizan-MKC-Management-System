@@ -1,6 +1,4 @@
-
 name: Deploy Mizan MKC to GitHub Pages
-
 on:
   push:
     branches:
